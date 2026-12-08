@@ -1,0 +1,43 @@
+# 英文聲音比較：同樣的句子，用不同的聲音各錄一次。挑好以後，這個檔案可以刪掉。
+
+@英文聲音 = en-US-Wavenet-F
+英|It's six thirty on Saturday morning.
+英|What time do you get up?
+英|I get up at six thirty on weekdays. On weekends, I get up at eight.
+英|Oops! Sorry for waking you up.
+英|You're an early bird.
+
+@英文聲音 = en-US-Neural2-F
+英|It's six thirty on Saturday morning.
+英|What time do you get up?
+英|I get up at six thirty on weekdays. On weekends, I get up at eight.
+英|Oops! Sorry for waking you up.
+英|You're an early bird.
+
+@英文聲音 = en-US-Neural2-H
+英|It's six thirty on Saturday morning.
+英|What time do you get up?
+英|I get up at six thirty on weekdays. On weekends, I get up at eight.
+英|Oops! Sorry for waking you up.
+英|You're an early bird.
+
+@英文聲音 = en-US-Chirp3-HD-Aoede
+英|It's six thirty on Saturday morning.
+英|What time do you get up?
+英|I get up at six thirty on weekdays. On weekends, I get up at eight.
+英|Oops! Sorry for waking you up.
+英|You're an early bird.
+
+@英文聲音 = en-US-Chirp3-HD-Leda
+英|It's six thirty on Saturday morning.
+英|What time do you get up?
+英|I get up at six thirty on weekdays. On weekends, I get up at eight.
+英|Oops! Sorry for waking you up.
+英|You're an early bird.
+
+@英文聲音 = en-US-Studio-O
+英|It's six thirty on Saturday morning.
+英|What time do you get up?
+英|I get up at six thirty on weekdays. On weekends, I get up at eight.
+英|Oops! Sorry for waking you up.
+英|You're an early bird.
