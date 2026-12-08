@@ -59,28 +59,33 @@ if (fs.existsSync(QDIR)) {
   fs.readdirSync(QDIR).filter(f => f.endsWith('.txt')).sort().forEach(f => {
     const folder = f.replace(/\.txt$/, '');
     if (!NAME_RE.test(folder)) { errors.push(`題目資料夾裡的檔名「${f}」只能用英文、數字、中文、- 和 _`); return; }
+    const over = { en: null, zh: null }; // 「@英文聲音 = …」只用在這個檔案（試聽比較用）
     fs.readFileSync(path.join(QDIR, f), 'utf8').replace(/^﻿/, '').split('\n').forEach((line, i) => {
       const raw = line.replace(/\r$/, '');
       if (!raw.trim() || raw.trim().startsWith('#')) return;
+      const ov = raw.trim().match(/^@\s*(英文|中文)聲音\s*[=＝:：]\s*(\S+)$/);
+      if (ov) { over[ov[1] === '英文' ? 'en' : 'zh'] = ov[2]; return; }
       const m = raw.match(/^\s*(英|中|EN|ZH|en|zh)\s*[|｜]\s*(.*)$/);
       if (!m) { errors.push(`題目/${f} 第 ${i + 1} 行，開頭要寫「英|」或「中|」：${raw}`); return; }
       const lang = /^(英|en)$/i.test(m[1]) ? 'en' : 'zh';
       const text = m[2].trim();
       if (!text) { errors.push(`題目/${f} 第 ${i + 1} 行沒有文字`); return; }
-      const name = folder + '/' + gameKey(lang + '|' + text);
+      const vo = over[lang];
+      const name = folder + '/' + gameKey(lang + '|' + text) + (vo ? '-' + vo.replace(/[^\w-]/g, '') : '');
       if (seen.has(name)) return;
       seen.add(name);
       const ssml = lang === 'zh' ? buildSSML(text, rules) : `<speak>${xmlEscape(text)}</speak>`;
-      items.push({ name, folder, lang, text, ssml, ann: lang === 'zh' ? annotate(text, rules) : null });
+      items.push({ name, folder, lang, text, ssml, vo, ann: lang === 'zh' ? annotate(text, rules) : null });
     });
   });
 }
 if (errors.length) fail('題目有錯：\n' + errors.join('\n'));
 
 // ---- 產生音檔 ----
-async function synth(ssml, v) {
+async function synth(it, v) {
+  let noRate = false;
   const body = {
-    input: { ssml },
+    input: it.lang === 'en' ? { text: it.text } : { ssml: it.ssml },
     voice: { languageCode: v.name.split('-').slice(0, 2).join('-'), name: v.name },
     audioConfig: { audioEncoding: 'MP3', speakingRate: v.rate },
   };
@@ -92,6 +97,7 @@ async function synth(ssml, v) {
     if (res.ok) return Buffer.from(data.audioContent, 'base64');
     const msg = (data.error && data.error.message) || res.statusText;
     if (res.status === 429 || res.status >= 500) { await new Promise(r => setTimeout(r, 5000 * attempt)); continue; }
+    if (res.status === 400 && !noRate) { noRate = true; delete body.audioConfig.speakingRate; continue; } // 有些聲音不能調語速
     throw new Error(`Google 回覆錯誤（${res.status}）：${msg}`);
   }
   throw new Error('Google 一直忙線，請稍後再按一次重新執行。');
@@ -105,7 +111,7 @@ function buildIndex(list) {
       ? it.ann.chars.map((c, k) => it.ann.ann[k] ? `<ruby class="m">${esc(c)}<rt>${esc(it.ann.ann[k].zy)}</rt></ruby>` : esc(c)).join('')
       : `<span class="en">${esc(it.text)}</span>`;
     const url = 'audio/' + it.name.split('/').map(encodeURIComponent).join('/') + '.mp3';
-    return `<tr><td class="n">${it.lang === 'en' ? '英' : '中'}<br>${esc(it.folder)}</td><td><div class="t">${txt}</div><audio controls preload="none" src="${url}"></audio></td></tr>`;
+    return `<tr><td class="n">${it.lang === 'en' ? '英' : '中'}<br>${esc(it.folder)}${it.vo ? '<br><b>' + esc(it.vo.replace(/^[a-z]+-[A-Z]+-/, '')) + '</b>' : ''}</td><td><div class="t">${txt}</div><audio controls preload="none" src="${url}"></audio></td></tr>`;
   }).join('\n');
   return `<!DOCTYPE html>
 <html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -147,7 +153,8 @@ document.addEventListener('play',function(e){document.querySelectorAll('audio').
   let made = 0, kept = 0, stopAll = false;
   const failures = [], todo = [];
   for (const it of items) {
-    const v = VOICE[it.lang];
+    const v = it.vo ? { name: it.vo, rate: VOICE[it.lang].rate } : VOICE[it.lang];
+    it.v = v;
     const hash = crypto.createHash('sha1').update(JSON.stringify([v.name, v.rate, it.ssml])).digest('hex').slice(0, 12);
     const file = path.join(AUDIO_DIR, it.name + '.mp3');
     if (manifest[it.name] && manifest[it.name].hash === hash && fs.existsSync(file)) { kept++; continue; }
@@ -159,7 +166,7 @@ document.addEventListener('play',function(e){document.querySelectorAll('audio').
     while (!stopAll && next < todo.length) {
       const { it, hash, file } = todo[next++];
       try {
-        const buf = await synth(it.ssml, VOICE[it.lang]);
+        const buf = await synth(it, it.v);
         fs.mkdirSync(path.dirname(file), { recursive: true });
         fs.writeFileSync(file, buf);
         manifest[it.name] = { hash, lang: it.lang, text: it.text };
