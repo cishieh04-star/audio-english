@@ -1,0 +1,244 @@
+# wonder-world-7-1.html 名師教室：遊戲實際會唸的每一句（一行一句）
+# 「英|」用英文聲音唸，「中|」用中文聲音唸。
+# 這些句子是從遊戲裡讀出來的，請不要修改文字，不然遊戲會找不到音檔。
+中|大家好，我是貓頭鷹老師。
+中|今天我們學第一課，
+英|Whale Watching
+中|，賞鯨去。
+中|Kevin、Amy 和新朋友們，要坐船去海上看鯨魚。
+中|這些朋友，來自不同的國家。
+中|我們先認識國家的英文，再聽故事，最後學怎麼問：你從哪裡來？
+英|Taiwan
+中|臺灣
+中|臺灣，就是我們住的地方。
+英|tee
+英|A.
+英|eye
+英|double you
+英|en
+英|Japan
+中|日本
+英|jay
+英|pee
+英|the U.S.A.
+中|美國
+中|美國的英文，前面要加
+英|the
+英|the U.K.
+中|英國
+中|英國的英文，前面也要加
+英|Canada
+中|加拿大
+英|see
+英|dee
+英|France
+中|法國
+英|eff
+英|are
+英|e.
+英|India
+中|印度
+英|Australia
+中|澳大利亞
+中|我們先用英文，把整個故事聽一次。看著圖，猜猜看他們在說什麼。
+英|Welcome, everyone.
+英|I can't wait to go whale watching.
+英|My name is Ella. Nice to meet you.
+英|Hi! I'm Tommy. It's my first time in Taiwan.
+英|Hi, Tommy! I'm from the U.K.. Where are you from?
+英|I'm from Canada.
+英|Are you from the U.S.A.?
+英|No, I'm not. I'm from France.
+英|Look! There's a whale.
+英|That's not a whale. It's a dolphin.
+英|Wow! There are more dolphins.
+英|Is that a whale?
+英|Yes, it is.
+英|What a big fish!
+英|A whale is not a fish. It's a mammal.
+英|This is amazing!
+英|We're so lucky.
+英|I like whales.
+中|故事聽完了。接下來，老師一句一句說明意思。
+中|意思是：歡迎大家。
+英|Welcome
+中|歡迎
+英|everyone
+中|大家
+中|意思是：我等不及要去賞鯨了！
+英|can't wait
+中|等不及
+英|whale watching
+中|賞鯨，坐船去看鯨魚
+中|意思是：我的名字是
+英|Ella
+中|。很高興認識你。
+英|My name is
+中|我的名字是
+英|Nice to meet you
+中|很高興認識你
+中|意思是：嗨！我是
+英|Tommy
+中|。這是我第一次來臺灣。
+英|first time
+中|第一次
+中|意思是：嗨，
+中|！我來自英國。你來自哪裡？
+英|I'm from
+中|我來自
+英|Where are you from?
+中|你來自哪裡？
+中|意思是：我來自加拿大。
+中|意思是：妳來自美國嗎？
+英|Are you from
+中|你來自……嗎？
+英|Amy
+中|在問
+中|意思是：不，我不是。我來自法國。
+英|No, I'm not.
+中|不，我不是。
+中|意思是：你們看！有一隻鯨魚。
+英|Look
+中|看
+英|There's
+中|有
+英|whale
+中|鯨魚
+中|意思是：那不是鯨魚，那是一隻海豚。
+英|That's not
+中|那不是
+英|dolphin
+中|海豚
+中|意思是：哇！還有更多海豚。
+英|more
+中|更多的
+英|dolphins
+中|很多隻海豚，後面加
+英|s
+中|意思是：那是一隻鯨魚嗎？
+英|Is that
+中|那是……嗎？
+中|意思是：是的，牠是。
+中|是的，牠是。
+中|意思是：好大的一條魚！
+英|What a big
+中|好大的
+英|fish
+中|魚
+中|意思是：鯨魚不是魚，牠是哺乳動物。
+英|is not
+中|不是
+英|mammal
+中|哺乳動物
+中|哺乳動物，就是媽媽用奶餵寶寶的動物。鯨魚、小狗，還有我們人，都是。
+中|意思是：這真是太神奇了！
+英|amazing
+中|太神奇、太棒了
+中|意思是：我們好幸運。
+英|We're
+中|我們是（
+英|We are
+英|lucky
+中|幸運的
+中|意思是：我喜歡鯨魚。
+英|like
+中|喜歡
+英|whales
+中|鯨魚（很多隻，加
+中|想知道一個人從哪個國家來，就這樣問。
+英|Where
+中|就是「哪裡」。
+英|are you
+中|你是
+英|from
+中|來自
+英|I'm from Japan.
+英|I'm
+中|就是
+英|I am
+中|，我是。
+中|我來自日本。
+中|把
+中|換成別的國家，就可以說你從哪裡來。
+英|I'm from Taiwan.
+中|我來自臺灣。
+英|Is he from the U.S.A.?
+中|問「他、她」，用
+英|Is
+中|放在最前面。
+英|he
+中|他
+中|美國嗎？
+中|他來自美國嗎？
+中|用
+中|問，就用
+英|is
+中|回答。
+英|Yes, he is.
+中|是的，他是。
+英|No, he's not. He's from the U.K..
+中|不，他不是。他來自英國。
+中|如果是女生，就把
+中|換成
+英|she
+英|Is she from the U.S.A.?
+中|她來自美國嗎？
+英|Yes, she is.
+英|No, she's not. She's from the U.K..
+中|我們來整理一下，記住這三隊。
+英|I
+中|我，用
+英|am
+英|you
+英|we
+英|they
+中|你、
+中|我們、
+中|他們，用
+英|Yuki
+中|他、
+中|她、一個人的名字，用
+中|國家的名字，和人的名字，第一個字母都要寫大寫。
+英|er
+英|ir
+英|ur
+中|，三種寫法，唸起來都一樣，嘴巴捲起來。
+英|clerk
+英|perm
+英|girl
+英|skirt
+英|nurse
+英|purse
+英|The clerk has a perm.
+中|店員燙了頭髮。
+英|The girl is wearing a skirt.
+中|女孩穿著裙子。
+英|The nurse has a purple purse.
+中|護士有一個紫色的錢包。
+中|聽聽看，這兩個字只差一點點，聲音就不一樣喔。
+英|fist
+英|first
+英|blue
+英|blur
+英|her
+英|bun
+英|burn
+英|Every country has a flag.
+中|每個國家，都有自己的國旗。
+中|臺灣的國旗，是紅色、藍色和白色。
+中|日本的國旗，白色中間有一個紅紅的圓，像太陽。
+中|加拿大的國旗，中間有一片紅色的楓葉。
+英|sushi
+中|壽司，是日本有名的食物。
+英|moose
+中|駝鹿，住在加拿大，頭上有大大的角。
+英|koala
+中|無尾熊，住在澳大利亞，喜歡抱著樹。
+英|I'm from Japan. My country is famous for sushi.
+中|我來自日本，我的國家以壽司有名。
+英|I'm from India. I'm long. I wear a yellow jacket. Monkeys like me.
+中|我來自印度。我長長的，穿著黃色外套，猴子喜歡我。
+中|答案是
+英|banana
+中|香蕉！
+中|名師教室上完了，去闖關吧！

@@ -1,0 +1,87 @@
+# wonder-world-5-chinese_new_year.html 名師教室：遊戲實際會唸的每一句（一行一句）
+# 「英|」用英文聲音唸，「中|」用中文聲音唸。
+# 這些句子是從遊戲裡讀出來的，請不要修改文字，不然遊戲會找不到音檔。
+中|大家好，我是貓頭鷹老師。
+中|今天我們學過年屋。
+中|我們先認識單字，再聽英文故事，然後一句一句看故事的意思。
+英|firecrackers
+中|鞭炮
+英|lion dance
+中|舞獅
+英|lucky money
+中|紅包、壓歲錢
+英|rice cake
+中|年糕
+英|spring couplet
+中|春聯
+英|tangerines
+中|橘子
+中|我們先用英文，把整個故事聽一次。看著圖，猜猜看他們在說什麼。
+英|Chinese New Year is coming. Everyone is busy.
+英|Good job!
+英|Thanks!
+英|Let's put up the spring couplets.
+英|Wait a minute, Boka!
+英|Here.
+英|They look yummy. I'm hungry.
+英|We have tangerines for good luck.
+英|We have rice cake for good luck, too.
+英|Happy Chinese New Year!
+英|Thanks, Dad. Happy Chinese New Year!
+英|Red is everywhere.
+英|Red is the color of luck in Chinese culture.
+英|Gong Xi Fa Cai!
+中|故事聽完了。接下來，老師一句一句說明意思。
+中|意思是：過年快到了。大家都很忙。
+中|意思是：做得好！
+中|是「做得好！」
+中|意思是：謝謝！
+中|是「謝謝！」
+中|意思是：我們來貼春聯吧。
+英|Let's
+中|是「我們一起來」。
+英|put up
+中|是「貼、掛」，
+英|spring couplets
+中|是春聯。
+中|意思是：
+英|Boka
+中|，等一下！
+英|Wait a minute!
+中|是「等一下！」
+中|意思是：貼這裡。
+中|是「這裡」。
+中|意思是：它們看起來好好吃。我餓了。
+英|They look yummy.
+中|是「它們看起來好好吃」。
+英|I'm hungry.
+中|是「我餓了」。
+中|意思是：我們吃橘子求好運。
+英|have
+中|是「吃」。
+英|for good luck
+中|是「求好運」。
+中|意思是：我們也吃年糕求好運。
+中|是年糕。
+英|too
+中|是「也」。
+中|意思是：新年快樂！
+中|是「新年快樂！」
+中|意思是：謝謝爸爸。新年快樂！
+英|Thanks, Dad.
+中|是「謝謝爸爸」。拿到紅包要說謝謝和新年快樂。
+中|意思是：到處都是紅色。
+英|everywhere
+中|是「到處」。
+中|是「到處都是紅色」。
+中|意思是：在中華文化裡，紅色代表好運。
+英|color
+中|是顏色，
+英|luck
+中|是好運，
+英|culture
+中|是文化。紅色在中華文化裡代表好運。
+中|意思是：恭喜發財！
+中|就是「恭喜發財！」
+中|最後，我們把單字再唸一次。
+中|名師教室上完了，去闖關吧！

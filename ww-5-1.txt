@@ -1,0 +1,221 @@
+# wonder-world-5-1.html 名師教室：遊戲實際會唸的每一句（一行一句）
+# 「英|」用英文聲音唸，「中|」用中文聲音唸。
+# 這些句子是從遊戲裡讀出來的，請不要修改文字，不然遊戲會找不到音檔。
+中|大家好，我是貓頭鷹老師。
+中|今天我們學第一課，
+英|The Best Drink
+中|，最好的飲料。
+中|我們先認識飲料單字，再聽英文故事，一句一句看故事的意思，最後學句型和發音。
+英|water
+中|水
+英|double you
+英|A.
+英|tee
+英|e.
+英|are
+英|juice
+中|果汁
+英|jay
+英|you
+英|eye
+英|see
+英|milk
+中|牛奶
+英|em
+英|el
+英|kay
+英|milk tea
+中|奶茶
+英|tea
+中|茶
+英|coffee
+中|咖啡
+英|oh
+英|eff
+英|cola
+中|可樂
+英|lemonade
+中|檸檬水
+英|en
+英|dee
+英|bubble tea
+中|珍珠奶茶
+英|hot chocolate
+中|熱巧克力
+英|soy milk
+中|豆漿
+中|我們先用英文，把整個故事聽一次。看著圖，猜猜看他們在說什麼。
+英|I'm thirsty.
+英|Me too. I need more water.
+英|Juice! I like juice. Do you like juice?
+英|No, I don't. I like water.
+英|Does Kevin like juice?
+英|Yes, he does.
+英|Bubu likes milk tea.
+英|Kevin, one for you and one for me.
+英|Thank you, but I need water now.
+英|I'm still thirsty.
+英|Me too. How come?
+英|Drink some water.
+英|We're not thirsty now. Water is the best.
+中|故事聽完了。接下來，老師一句一句說明意思。
+中|意思是：我口渴。
+英|I'm
+中|我是（
+英|I am
+英|thirsty
+中|口渴的
+中|意思是：我也是。我需要更多水。
+英|Me too
+中|我也是
+英|need
+中|需要
+英|more
+中|更多的
+中|意思是：果汁！我喜歡果汁。你喜歡果汁嗎？
+英|like
+中|喜歡
+英|Do you like
+中|你喜歡……嗎？
+中|意思是：不，我不喜歡。我喜歡水。
+英|don't
+中|不（
+英|do not
+中|意思是：
+英|Kevin
+中|喜歡果汁嗎？
+英|Does
+中|問「他、她」喜不喜歡，放在最前面
+中|意思是：是的，他喜歡。
+英|he
+中|他
+英|does
+中|用
+中|問，就用
+中|回答
+英|Bubu
+中|喜歡奶茶。
+英|likes
+中|喜歡（說一個人，
+中|要加
+英|s
+中|，一瓶給你，一瓶給我。
+英|one for you
+中|一個給你
+英|one for me
+中|一個給我
+中|意思是：謝謝，但是我現在需要水。
+英|but
+中|但是
+英|now
+中|現在
+中|意思是：我還是口渴。
+英|still
+中|還是、仍然
+中|意思是：我也是。為什麼呢？
+英|How come
+中|為什麼
+中|意思是：喝一些水吧。
+英|drink
+中|喝
+英|some
+中|一些
+中|意思是：我們現在不渴了。水是最好的。
+英|We're not
+中|我們不是（
+英|We are not
+英|the best
+中|最好的
+英|I like juice.
+英|I
+中|我
+英|I like juice
+中|，我喜歡果汁。
+英|Do you like juice?
+中|要問「你喜不喜歡」，把
+英|Do
+中|放在最前面。
+中|你
+中|果汁嗎？
+中|你喜歡果汁嗎？
+英|do
+中|回答。
+英|Yes, I do.
+中|是的，我喜歡。
+英|No, I don't.
+中|不，我不喜歡。
+中|就是
+中|，不的意思。
+英|I like water.
+中|我喜歡水。
+中|如果說的是
+中|一個人，就是他。
+中|後面要加上一個
+英|Kevin likes water.
+中|喜歡水。
+中|問
+中|一個人，就是他，要用
+中|有了
+中|就不用加
+英|Does Kevin like juice? Kevin
+中|是的，他喜歡。
+英|No, he doesn't.
+中|不，他不喜歡。
+中|如果是女生，就把
+中|換成
+英|she
+英|Yes, she does.
+中|是的，她喜歡。
+中|我們來整理一下。
+英|we
+英|they
+中|我、
+中|你、
+中|我們、
+中|他們，都用
+英|it
+中|他、
+中|她、
+中|它，都用
+英|e
+英|ea
+英|ee
+中|，這三種寫法，都唸長長的
+英|Eve
+英|these
+英|peach
+英|tree
+英|green
+中|聽聽看，短短的音和長長的音，不一樣喔。
+英|pet
+英|Pete
+英|bet
+英|beat
+英|sit
+英|seat
+英|Sweet drinks are not good for you.
+中|甜的飲料，對身體不好。
+中|一顆方糖，是5公克的糖。
+中|一杯珍珠奶茶，有40公克的糖。
+中|我們5公克、5公克地數。
+中|5
+中|10
+中|15
+中|20
+中|25
+中|30
+中|35
+中|40
+中|數了8次，就是8顆方糖！好多糖喔。
+英|Drink often.
+中|常常喝：
+中|水。
+英|Drink rarely.
+中|很少喝：
+中|可樂、
+中|珍珠奶茶。
+英|Think before you drink.
+中|喝飲料之前，先想一想。
+英|Water is the best!
+中|水是最好的！
+中|名師教室上完了，去闖關吧！
