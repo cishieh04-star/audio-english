@@ -1,0 +1,8 @@
+# 英文課語音設定（wonder-world 名師教室用）
+# 英文聲音可用：en-US-Wavenet-F、en-US-Wavenet-H、en-US-Wavenet-C、en-US-Wavenet-E（都是女聲）
+# 中文聲音可用：cmn-TW-Wavenet-A、cmn-TW-Wavenet-B、cmn-TW-Wavenet-C
+# 改了聲音或語速，只會重錄那一種語言的句子
+英文聲音 = en-US-Wavenet-F
+英文語速 = 0.85
+中文聲音 = cmn-TW-Wavenet-A
+中文語速 = 0.95
