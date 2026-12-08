@@ -1,0 +1,220 @@
+# wonder-world-7-4 名師教室：遊戲實際會唸的每一句（一行一句）
+# 「英|」用英文聲音唸，「中|」用中文聲音唸。
+# 這些句子是從遊戲裡讀出來的，請不要修改文字，不然遊戲會找不到音檔。
+中|大家好，我是貓頭鷹老師。
+中|今天我們學第四課，
+英|A Call in the Morning
+中|，早上的一通電話。
+中|星期六一大早，Bubu 就打電話給還在睡覺的 Amy。
+中|我們要學：一天做的事情，還有怎麼說幾點鐘。
+英|get up
+中|起床
+英|have breakfast
+中|吃早餐
+英|go to school
+中|上學
+英|have lunch
+中|吃午餐
+英|go home
+中|回家
+英|have dinner
+中|吃晚餐
+英|do my homework
+中|做我的功課
+英|go to bed
+中|上床睡覺
+中|我們先用英文，把整個故事聽一次。看著圖，猜猜看他們在說什麼。
+英|It's six thirty on Saturday morning.
+英|It's sunny today. Let's go to the park.
+英|Good idea! We can play basketball.
+英|Who's calling?
+英|Morning, Amy. Let's go to the park.
+英|Now? It's Saturday! It's six thirty in the morning. Do you get up at six thirty on Saturdays?
+英|No, I get up at six o'clock every day.
+英|You're an early bird.
+英|Yes, I am. What time do you get up?
+英|I get up at six thirty on weekdays. On weekends, I get up at eight.
+英|Oops! Sorry for waking you up.
+英|It's OK. See you at the park at seven thirty.
+英|See you then.
+英|Nice shot, Bubu!
+英|You're really good at basketball.
+英|Stop, Lucky!
+中|故事聽完了。接下來，老師一句一句說明意思。
+中|意思是：現在是星期六早上六點三十分。
+英|six thirty
+中|六點三十分
+英|Saturday
+中|星期六
+英|morning
+中|早上
+中|意思是：今天天氣很晴朗。我們去公園吧。
+英|sunny
+中|晴朗的
+英|Let's
+中|我們一起
+英|park
+中|公園
+中|意思是：好主意！我們可以打籃球。
+英|Good idea
+中|好主意
+英|basketball
+中|籃球
+中|意思是：是誰打電話來呀？
+中|是誰打電話來？
+英|Amy
+中|還在睡覺，電話鈴鈴鈴響了。
+中|意思是：早安，
+中|。我們去公園吧。
+英|Morning
+中|早安
+中|意思是：現在？今天是星期六耶！現在才早上六點三十分。你星期六都六點三十分起床嗎？
+英|Now?
+中|現在？
+英|in the morning
+英|on Saturdays
+中|每個星期六
+中|意思是：不，我每天六點就起床了。
+英|six o'clock
+中|六點整
+英|every day
+中|每天
+中|意思是：你真是早起的人。
+英|early bird
+中|早起的人
+中|是早起的鳥，意思是很早起床的人。
+中|意思是：對啊。妳幾點起床？
+英|What time
+中|幾點
+英|do you get up
+中|你起床
+中|意思是：我上學的日子六點三十分起床。週末，我八點起床。
+英|weekdays
+中|平日，星期一到星期五
+英|weekends
+中|週末，星期六和星期天
+英|eight
+中|八點
+中|意思是：糟糕！對不起把妳吵醒了。
+英|Oops
+中|糟糕
+英|Sorry
+中|對不起
+英|waking you up
+中|把你吵醒
+中|意思是：沒關係。七點三十分在公園見。
+英|It's OK.
+中|沒關係。
+英|See you
+中|見面、再見
+英|seven thirty
+中|七點三十分
+中|意思是：到時候見！
+英|then
+中|到時候
+中|意思是：
+英|Bubu
+中|，投得好！
+英|Nice shot
+中|投得好
+中|意思是：你籃球打得真好。
+英|really
+中|真的
+英|good at
+中|很會、很擅長
+英|Lucky
+中|，停下來！
+英|Stop
+中|停下來
+中|小狗
+中|把籃球搶走了，好好笑！
+中|英文說時間很簡單：先說幾點，再說幾分。
+中|六點整。整點的時候，說
+英|o'clock
+中|六點三十分。
+英|seven fifteen
+中|七點十五分。
+英|four twenty
+中|四點二十分。
+英|What time do you get up?
+中|，就是「幾點」。
+英|do
+中|問句
+英|you
+中|你
+中|你幾點起床？
+英|I get up at six thirty.
+英|I
+中|我
+中|說在幾點，前面要加
+英|at
+中|我六點三十分起床。
+英|I have breakfast at seven.
+中|我七點吃早餐。
+英|I go to bed at nine thirty.
+中|我九點三十分上床睡覺。
+英|Do you have lunch at twelve?
+中|你十二點吃午餐嗎？
+英|Yes, I do.
+中|是的。
+英|No, I don't. I have lunch at twelve thirty.
+中|不，我十二點三十分吃午餐。
+英|What time does Kevin get up?
+中|問一個人，他或她，用
+英|does
+英|Kevin
+中|Kevin
+中|Kevin 幾點起床？
+中|回答「他」幾點做什麼，動詞要變身喔。
+英|do, does
+英|go, goes
+英|get, gets
+英|have, has
+英|He gets up at six.
+中|他六點起床。
+英|She goes to school at seven thirty.
+中|她七點三十分上學。
+英|ou
+中|和
+英|ow
+中|，唸起來一樣，嘴巴從大大的變圓圓的。
+英|house
+英|mouse
+英|shout
+英|clown
+英|owl
+英|shower
+英|There is a mouse in the house.
+中|房子裡有一隻老鼠。
+英|The clown has an owl.
+中|小丑有一隻貓頭鷹。
+中|聽聽看，這兩個字只差一點點，聲音就不一樣喔。
+英|coach
+英|couch
+英|oil
+英|tone
+英|town
+英|load
+英|loud
+中|我們來學看時鐘。
+中|短短的紅色針，告訴我們是幾點。
+中|長長的藍色針，告訴我們是幾分。
+中|長針指著最上面的12，就是整點。
+中|短針指著3，就是三點整。
+英|It's three o'clock.
+中|長針走到最下面的6，就是30分，也就是半。
+中|短針在6和7的中間。
+中|所以是六點三十分。
+英|It's six thirty.
+中|Amy 平常就是六點三十分起床喔。
+英|Build good habits!
+中|養成好習慣！
+英|Get 8 hours of sleep every day.
+中|每天睡飽8小時。
+英|Have breakfast every day.
+中|每天吃早餐，才有力氣。
+英|Exercise every week.
+中|每個星期都要運動。
+英|Early to bed and early to rise.
+中|早睡早起，身體好。
+中|名師教室上完了，去闖關吧！
