@@ -322,3 +322,10 @@
 英|who loves us always,
 英|who makes our hearts
 英|you!"
+中|選項是：
+中|第一個
+中|第二個
+中|第三個
+中|第四個
+中|第五個
+中|第六個
