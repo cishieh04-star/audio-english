@@ -134,3 +134,22 @@
 英|Lord, bird, Praise, the
 英|bird, Lord, Praise, the
 英|My sister plays the bell.
+中|什麼？
+中|什麼？。選項有：
+中|我們來跳舞。。
+中|我們來跳舞。。用英文排出這句話。
+中|我充滿喜樂。，英文怎麼說？
+中|我充滿喜樂。，英文怎麼說？。選項：
+中|我唱一首歌。，英文怎麼說？。選項：
+中|照順序戳破泡泡。
+中|第3關，泡泡拼字。照順序戳破字母泡泡，拼出單字！
+中|第4關，句子小火車。點單字，排成一句英文。
+中|第5關，吹走雷雨怪。答對題目，吹風把雷雨怪吹走！
+中|讚美，
+中|鋼琴，
+英|Lord, voice, the, Praise
+英|Praise the
+英|Praise, Lord, horn, the
+英|Praise, the, Lord, sky
+英|p
+英|us
