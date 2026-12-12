@@ -1,0 +1,101 @@
+# wonder-world-5-2.html 名師教室：遊戲實際會唸的每一句（一行一句）
+# 「英|」用英文聲音唸，「中|」用中文聲音唸。
+# 這些句子是從遊戲裡讀出來的，請不要修改文字，不然遊戲會找不到音檔。
+中|大家好，我是貓頭鷹老師。
+中|今天我們學水果沙拉屋。
+中|我們先認識單字，再聽英文故事，然後一句一句看故事的意思。
+英|apples
+中|蘋果
+英|A.
+英|pee
+英|el
+英|e.
+英|ess
+英|bananas
+中|香蕉
+英|bee
+英|en
+英|grapes
+中|葡萄
+英|gee
+英|are
+英|guavas
+中|芭樂
+英|you
+英|vee
+英|oranges
+中|柳橙
+英|oh
+英|papayas
+中|木瓜
+英|why
+英|pineapples
+中|鳳梨
+中|我們先用英文，把整個故事聽一次。看著圖，猜猜看他們在說什麼。
+英|Let's make fruit salad!
+英|Let's wash our hands first.
+英|How many oranges do we need?
+英|We need six oranges.
+英|Save the peel, Jello. We can make orange peel cleaner.
+英|So many grapes! How many grapes do we need?
+英|We need a lot.
+英|I like grapes.
+英|Boka, are you OK?
+英|Phew! That was close!
+英|Be careful next time, Boka.
+中|故事聽完了。接下來，老師一句一句說明意思。
+中|意思是：我們來做水果沙拉吧！
+英|Let's
+中|是「我們一起來」。
+英|make
+中|是「做」，
+英|fruit salad
+中|是水果沙拉。
+中|意思是：我們先洗手吧。
+英|wash
+中|是「洗」，
+英|our hands
+中|是「我們的手」，
+英|first
+中|是「先」。做菜前要先洗手喔！
+中|意思是：我們需要幾顆柳橙？
+英|How many
+中|是「幾個」。
+中|是「我們需要幾顆柳橙？」
+中|意思是：我們需要六顆柳橙。
+英|six oranges
+中|是「六顆柳橙」。兩個以上的水果要加
+英|s
+中|意思是：
+英|Jello
+中|，把皮留下來。我們可以做柳橙皮清潔劑。
+英|save
+中|是「留下來」，
+英|peel
+中|是「水果的皮」，
+英|cleaner
+中|是「清潔劑」。柳橙皮可以做清潔劑。
+中|意思是：好多葡萄！我們需要幾顆葡萄？
+英|So many grapes!
+中|是「好多葡萄！」
+中|意思是：我們需要很多。
+英|a lot
+中|是「很多」。
+中|意思是：我喜歡葡萄。
+中|是「我喜歡葡萄」。
+英|Boka
+中|，你還好嗎？
+英|Are you OK?
+中|是「你還好嗎？」
+中|意思是：呼！好險！
+英|Phew!
+中|是鬆一口氣的聲音。
+英|That was close!
+中|是「好險！」
+中|，下次要小心。
+英|careful
+中|是「小心的」，
+英|next time
+中|是「下一次」。吃東西要慢慢吃，不要一次吃太多。
+中|最後，我們把單字再唸一次。
+中|名師教室上完了，去闖關吧！

@@ -1,0 +1,221 @@
+# wonder-world-7-2.html 名師教室：遊戲實際會唸的每一句（一行一句）
+# 「英|」用英文聲音唸，「中|」用中文聲音唸。
+# 這些句子是從遊戲裡讀出來的，請不要修改文字，不然遊戲會找不到音檔。
+中|大家好，我是貓頭鷹老師。
+中|今天我們學第二課，
+英|Having a Cold
+中|，感冒了。
+中|Joe 不舒服，臉紅紅的。他怎麼了呢？
+中|我們要學：怎麼說哪裡不舒服，和怎麼問別人哪裡不舒服。
+英|cold
+中|感冒
+英|see
+英|oh
+英|el
+英|dee
+英|cough
+中|咳嗽
+英|you
+英|gee
+英|aitch
+英|fever
+中|發燒
+英|eff
+英|e.
+英|vee
+英|are
+英|headache
+中|頭痛
+英|head
+中|是頭，
+英|ache
+中|是痛。頭痛，就是
+英|A.
+英|stomachache
+中|胃痛、肚子痛
+英|stomach
+中|是肚子，
+中|是痛。
+英|toothache
+中|牙痛
+英|tooth
+中|是牙齒，
+英|runny nose
+中|流鼻水
+英|sore throat
+中|喉嚨痛
+中|我們先用英文，把整個故事聽一次。看著圖，猜猜看他們在說什麼。
+英|Come on, everyone. Dinner is ready.
+英|Are you OK, Joe?
+英|No, I'm not. I don't feel well.
+英|What's wrong?
+英|I have a headache.
+英|You look flushed.
+英|Does he have a fever?
+英|Yes, he does.
+英|Mom, I think Joe is sick.
+英|Let me take you to the doctor now.
+英|I have a headache and a fever.
+英|What's wrong? Do you have a stomachache?
+英|No, I'm just hungry.
+中|故事聽完了。接下來，老師一句一句說明意思。
+中|意思是：大家快來，晚餐準備好了。
+英|Come on
+中|快來
+英|Dinner
+中|晚餐
+英|ready
+中|準備好了
+中|意思是：
+英|Joe
+中|，你還好嗎？
+英|Are you OK?
+中|你還好嗎？
+中|意思是：不，我不好。我身體不舒服。
+英|No, I'm not.
+中|不，我不好。
+英|don't feel well
+中|不舒服
+中|意思是：怎麼了？
+中|怎麼了？哪裡不舒服？
+中|意思是：我頭痛。
+英|I have
+中|我有
+中|意思是：你的臉看起來紅紅的。
+英|look
+中|看起來
+英|flushed
+中|臉紅紅的
+中|意思是：他有發燒嗎？
+英|Does he have
+中|他有……嗎？
+中|意思是：是的，他有。
+中|是的，他有。
+中|溫度計是 38 度，
+中|發燒了。
+中|意思是：媽媽，我想
+中|生病了。
+英|I think
+中|我想
+英|sick
+中|生病的
+中|意思是：我現在就帶你去看醫生。
+英|take you to
+中|帶你去
+英|the doctor
+中|醫生
+中|意思是：哪裡不舒服？
+中|哪裡不舒服？
+中|意思是：我頭痛，還有發燒。
+英|and
+中|和
+中|意思是：你怎麼了？你肚子痛嗎？
+英|Do you have
+中|你有……嗎？
+中|肚子痛
+中|醫生看到
+英|Bubu
+中|抱著肚子，就問他。
+中|意思是：不，我只是肚子餓了！
+英|just
+中|只是
+英|hungry
+中|肚子餓
+中|原來
+中|沒有生病，只是想吃晚餐，好好笑！
+中|看到朋友不舒服，就關心地問：
+英|What's
+中|就是
+英|What is
+英|wrong
+中|不對勁的
+英|I
+中|我
+英|have
+中|有
+英|a headache
+中|，一個頭痛，就是頭痛。
+中|我頭痛。
+中|英文說生病，要說「我有」一個頭痛。
+英|I have a fever.
+中|我發燒。
+英|I have a cough.
+中|我咳嗽。
+中|說「有」，有兩個字：
+英|has
+英|we
+英|they
+中|我、
+中|你、
+中|我們、
+中|他們，用
+英|he
+英|she
+英|Amy
+中|他、
+中|她、一個人的名字，用
+英|He has a cold.
+中|他感冒了。
+中|問「他、她」，用
+英|Does
+中|放在最前面。
+中|他
+中|有了
+中|，就用
+中|，不用
+英|a fever
+中|發燒嗎？
+中|他有發燒嗎？
+中|用
+中|問，就用
+英|does
+中|回答。
+英|No, he doesn't. He has a cough.
+中|不，他沒有。他咳嗽。
+中|問你，用
+英|Do
+英|Do you have a fever?
+中|你有發燒嗎？
+英|Yes, I do.
+中|是的，我有。
+英|No, I don't.
+中|不，我沒有。
+英|ar
+中|，嘴巴張大大的。
+英|car
+英|farm
+英|party
+英|or
+中|，嘴巴圓圓的。
+英|corn
+英|horse
+英|pork
+英|There's a party at the farm.
+中|農場有一個派對。
+英|Have some corn and pork.
+中|吃一些玉米和豬肉。
+中|聽聽看，這兩個字只差一點點，聲音就不一樣喔。
+英|park
+英|card
+英|cord
+英|born
+英|barn
+英|form
+英|Stay healthy!
+中|保持健康！
+英|Wash your hands.
+中|用肥皂洗手，把細菌洗掉。
+英|Drink water.
+中|多喝水。
+英|Exercise.
+中|常常運動，身體會更強壯。
+中|感冒的時候，世界各地的人有不同的方法。
+英|chicken soup
+中|美國人喝雞湯。
+英|honey lemon tea
+中|很多人喝蜂蜜檸檬茶。
+中|臺灣有烤橘子，還有冰糖燉梨。
+中|不過，感冒最好的方法，就是多睡覺，多喝水。
+英|Get some rest and drink lots of water.
+中|如果很不舒服，就要去看醫生喔。
+中|名師教室上完了，去闖關吧！

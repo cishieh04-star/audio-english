@@ -1,0 +1,115 @@
+# wonder-world-5-4.html 名師教室：遊戲實際會唸的每一句（一行一句）
+# 「英|」用英文聲音唸，「中|」用中文聲音唸。
+# 這些句子是從遊戲裡讀出來的，請不要修改文字，不然遊戲會找不到音檔。
+中|大家好，我是貓頭鷹老師。
+中|今天我們學科目教室屋。
+中|我們先認識單字，再聽英文故事，然後一句一句看故事的意思。
+英|art
+中|美術
+英|A.
+英|are
+英|tee
+英|Chinese
+中|國語
+英|see
+英|aitch
+英|eye
+英|en
+英|e.
+英|ess
+英|English
+中|英語
+英|gee
+英|el
+英|math
+中|數學
+英|em
+英|music
+中|音樂
+英|you
+英|PE
+中|體育
+英|pee
+英|science
+中|自然
+英|social studies
+中|社會
+中|我們先用英文，把整個故事聽一次。看著圖，猜猜看他們在說什麼。
+英|I love math.
+英|Not me. I don't like numbers.
+英|And I really don't like THIS number.
+英|Then what's your favorite subject?
+英|My favorite subject is English.
+英|How about you, Jello?
+英|My favorite subject is art.
+英|What's Boka's favorite subject?
+英|His favorite subject is PE.
+英|Boka, I guess you like Tuesday.
+英|Yes! How do you know that?
+英|You have PE class on Tuesday.
+英|I also have cooking class on Tuesday. That's my favorite class, too.
+中|故事聽完了。接下來，老師一句一句說明意思。
+中|意思是：我愛數學。
+英|love
+中|是「很喜歡、愛」，
+中|是數學。
+中|意思是：我不是。我不喜歡數字。
+英|Not me.
+中|是「我不是」。
+英|don't like
+中|是「不喜歡」，
+英|numbers
+中|是「數字」。
+中|意思是：而且我真的很不喜歡這個數字。
+英|really
+中|是「真的」。
+英|THIS number
+中|是「這個數字」。
+中|意思是：那你最喜歡的科目是什麼？
+英|Then
+中|是「那麼」。
+英|favorite subject
+中|是「最喜歡的科目」。
+中|意思是：我最喜歡的科目是英語。
+英|My favorite subject is
+中|… 是「我最喜歡的科目是……」。
+中|是英語。
+中|意思是：
+英|Jello
+中|，那你呢？
+英|How about you?
+中|是「那你呢？」
+中|意思是：我最喜歡的科目是美術。
+中|是美術。
+英|Boka
+中|最喜歡的科目是什麼？
+英|Boka's
+中|是「
+中|的」。
+中|意思是：他最喜歡的科目是體育。
+英|His
+中|是「他的」，說男生用
+英|his
+中|是體育。
+中|，我猜你喜歡星期二。
+英|guess
+中|是「猜」。
+英|I guess you like Tuesday.
+中|是「我猜你喜歡星期二」。
+中|意思是：對！你怎麼知道？
+英|How do you know that?
+中|是「你怎麼知道？」
+中|意思是：你星期二有體育課。
+英|have PE class
+中|是「上體育課」。
+英|on Tuesday
+中|是「在星期二」。
+中|意思是：我星期二也有烹飪課。那也是我最喜歡的課。
+英|also
+中|是「也」。
+英|cooking class
+中|是「烹飪課」。
+英|That's my favorite class, too.
+中|是「那也是我最喜歡的課」。
+中|最後，我們把單字再唸一次。
+中|名師教室上完了，去闖關吧！

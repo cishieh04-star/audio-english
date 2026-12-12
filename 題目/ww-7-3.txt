@@ -1,0 +1,218 @@
+# wonder-world-7-3.html 名師教室：遊戲實際會唸的每一句（一行一句）
+# 「英|」用英文聲音唸，「中|」用中文聲音唸。
+# 這些句子是從遊戲裡讀出來的，請不要修改文字，不然遊戲會找不到音檔。
+中|大家好，我是貓頭鷹老師。
+中|今天我們學第三課，
+英|From Farm to Table
+中|，從農場到餐桌。
+中|Amy 的爸爸，帶大家去農場。大家要一起做好吃的東西！
+中|我們要學：怎麼問別人想吃什麼，和怎麼點餐。
+英|pizza
+中|披薩
+英|pee
+英|eye
+英|zee
+英|A.
+英|rice
+中|米飯
+英|are
+英|see
+英|e.
+英|soup
+中|湯
+英|ess
+英|oh
+英|you
+英|steak
+中|牛排
+英|tee
+英|kay
+英|dumplings
+中|水餃
+英|noodles
+中|麵
+英|en
+英|dee
+英|el
+英|sandwiches
+中|三明治
+中|一個是
+英|sandwich
+中|，很多個要加
+英|es
+英|French fries
+中|薯條
+中|我們先用英文，把整個故事聽一次。看著圖，猜猜看他們在說什麼。
+英|Amy's dad takes the kids to the farm.
+英|The corn is fresh.
+英|I like potatoes. I can make some French fries.
+英|I can make some sandwiches.
+英|I can make a pizza.
+英|I'm done. It smells so good.
+英|The sandwiches are ready.
+英|What would you like to eat?
+英|I'd like some pizza, please.
+英|I'd like a sandwich, please.
+英|Sure! Here you are.
+英|Would you like some French fries?
+英|No, thank you. My plate is full.
+英|I'm so hungry.
+英|Me too. I could eat a horse.
+英|What? A horse?
+中|故事聽完了。接下來，老師一句一句說明意思。
+中|意思是：
+英|Amy
+中|的爸爸帶孩子們去農場。
+英|Amy's dad
+中|的爸爸
+英|takes
+中|帶
+英|farm
+中|農場
+中|意思是：這玉米好新鮮。
+英|corn
+中|玉米
+英|fresh
+中|新鮮的
+中|意思是：我喜歡馬鈴薯。我可以做一些薯條。
+英|potatoes
+中|馬鈴薯
+英|I can make
+中|我會做
+中|薯條，就是用馬鈴薯做的喔。
+中|意思是：我可以做一些三明治。
+中|三明治（很多個）
+中|意思是：我可以做一個披薩。
+英|a pizza
+中|一整個披薩
+中|意思是：我做好了，聞起來好香。
+英|I'm done.
+中|我完成了。
+英|smells
+中|聞起來
+英|so good
+中|好香、好棒
+中|意思是：三明治做好了。
+英|ready
+中|準備好的
+中|意思是：你想要吃什麼？
+中|你想要吃什麼？
+中|意思是：我想要一些披薩，麻煩你。
+英|I'd like
+中|我想要（
+英|I would like
+英|some pizza
+中|一些披薩
+英|please
+中|請、麻煩你
+中|意思是：我想要一個三明治，麻煩你。
+英|a sandwich
+中|一個三明治
+中|意思是：好啊！拿去吧。
+英|Sure
+中|當然好
+英|Here you are.
+中|給你、拿去吧。
+中|意思是：你想要一些薯條嗎？
+英|Would you like
+中|你想要……嗎？
+中|意思是：不用了，謝謝。我的盤子滿了。
+英|No, thank you.
+中|不用了，謝謝。
+英|plate
+中|盤子
+英|full
+中|滿的
+中|意思是：我好餓喔。
+英|hungry
+中|餓的
+中|意思是：我也是。我餓到可以吃下一匹馬！
+英|Me too.
+中|我也是。
+英|I could eat a horse.
+中|我好餓（餓到可以吃下一匹馬）
+中|這是英文的一句俏皮話，意思是：我非常非常餓。
+中|意思是：什麼？一匹馬？
+英|What?
+中|什麼？
+英|A horse?
+中|一匹馬？
+英|Bubu
+中|聽不懂，以為真的要吃馬，嚇了一大跳！
+中|在餐廳，服務生會很有禮貌地問你：
+英|What
+中|什麼
+英|would you like
+中|，是很有禮貌的「你想要」。
+英|to eat
+中|吃
+英|I'd
+中|就是
+英|I would
+中|，我想要。
+英|some pizza,
+中|最後加
+中|，更有禮貌。
+中|我想要一些披薩，麻煩你。
+英|Would you like some sandwiches?
+英|Would
+中|放在最前面，就是在問：你想要嗎？
+英|some
+中|一些
+中|你想要一些三明治嗎？
+英|Yes, please.
+中|好的，麻煩你。
+中|不想要的時候，也要說謝謝喔。
+英|a
+中|，是一個。
+中|一整個披薩。
+中|一個三明治。
+中|，是一些。很多個的時候，後面要加
+英|s
+中|或
+英|some sandwiches
+英|some dumplings
+英|some noodles
+中|可以一個一個數的，很多個要加
+中|不好一個一個數的，就不用加
+英|oi
+中|和
+英|oy
+中|，唸起來一樣，嘴巴從圓圓的變扁扁的。
+英|coin
+英|noise
+英|soil
+英|boy
+英|joy
+英|toy
+英|There is a coin in the soil.
+中|泥土裡有一個硬幣。
+英|The boy is playing with a toy.
+中|男孩在玩玩具。
+中|聽聽看，這兩個字只差一點點，聲音就不一樣喔。
+英|paint
+英|point
+英|sail
+英|bay
+中|我們吃的食物，是從哪裡來的呢？
+中|先在農場種出來，再用貨車載到市場，最後做成好吃的菜，放到餐桌上。
+英|From farm to table.
+中|從農場到餐桌。
+中|所以吃東西的時候，要謝謝農夫喔。
+英|Let's make a pizza!
+中|我們來做披薩！
+英|First, slice the tomatoes.
+中|第一，切番茄。
+英|Next, spread some tomato sauce on the dough.
+中|接著，在麵皮上抹番茄醬。
+英|Then, add cheese and tomato slices.
+中|然後，放上起司和番茄片。
+英|Lastly, bake the pizza in the oven.
+中|最後，把披薩放進烤箱烤。
+英|beef noodles
+中|臺灣有牛肉麵，湯很濃。
+英|pho
+中|越南有河粉，湯清清的。
+英|spaghetti
+中|義大利有義大利麵，長長細細的。
+中|名師教室上完了，去闖關吧！

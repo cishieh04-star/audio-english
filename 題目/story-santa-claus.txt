@@ -345,3 +345,74 @@
 中|不會念的英文？點一下單字，就會念給你聽。
 中|念太快？按「設定」，把說話速度調慢。
 中|聽不到聲音？請關掉靜音，再把音量調大一點。
+# 2026-12-12 新增：簡單單字、5 秒自動出答案、故事教室中英一起說
+中|看圖片，綿羊。英文怎麼說？
+中|看圖片，禮物。英文怎麼說？
+英|sock
+中|就是襪子。
+中|看圖片，襪子。英文怎麼說？
+英|bed
+中|床
+中|就是床。
+中|看圖片，床。英文怎麼說？
+中|床。
+英|deer
+中|鹿
+中|就是鹿。
+中|看圖片，鹿。英文怎麼說？
+中|鹿。
+英|snow
+中|雪
+中|就是雪。
+中|看圖片，雪。英文怎麼說？
+中|雪。
+中|看圖片，眼睛。英文怎麼說？
+中|這是綿羊。聽一聽，英文怎麼拼？
+英|S
+英|H
+英|E
+英|P
+中|這是禮物。聽一聽，英文怎麼拼？
+英|G
+英|I
+英|F
+英|T
+中|這是襪子。聽一聽，英文怎麼拼？
+英|O
+英|C
+英|K
+中|這是床。聽一聽，英文怎麼拼？
+英|B
+英|D
+中|這是鹿。聽一聽，英文怎麼拼？
+英|R
+中|這是雪。聽一聽，英文怎麼拼？
+英|N
+英|W
+中|這是眼睛。聽一聽，英文怎麼拼？
+英|Y
+英|John was counting blank.
+英|John was counting sheep.
+英|John was in blank.
+英|John was in bed.
+中|意思是：約翰躺在床上。
+英|Santa came with a blank.
+英|Santa came with a deer.
+中|意思是：聖誕老人帶著一隻鹿來。
+英|Santa has a white beard like blank.
+英|Santa has a white beard like snow.
+中|意思是：聖誕老人的鬍子白得像雪。
+英|Santa has twinkling blank.
+英|Santa has twinkling eyes.
+中|意思是：聖誕老人有閃亮的眼睛。
+英|Santa put a gift in the blank.
+英|Santa put a gift in the sock.
+中|意思是：聖誕老人把禮物放進襪子裡。
+英|Santa left a blank for John.
+英|Santa left a gift for John.
+中|意思是：聖誕老人留了一份禮物給約翰。
+中|時間到了，答案是第一個。
+中|時間到了，答案是第二個。
+中|時間到了，答案是第三個。
+中|時間到了，答案是第四個。
+中|英文故事唸完了！接下來，我們一頁一頁，先聽英文，再聽中文。

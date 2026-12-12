@@ -1,0 +1,108 @@
+# wonder-world-5-3.html 名師教室：遊戲實際會唸的每一句（一行一句）
+# 「英|」用英文聲音唸，「中|」用中文聲音唸。
+# 這些句子是從遊戲裡讀出來的，請不要修改文字，不然遊戲會找不到音檔。
+中|大家好，我是貓頭鷹老師。
+中|今天我們學日曆屋。
+中|我們先認識單字，再聽英文故事，然後一句一句看故事的意思。
+英|Sunday
+中|星期日
+英|ess
+英|you
+英|en
+英|dee
+英|A.
+英|why
+英|Monday
+中|星期一
+英|em
+英|oh
+英|Tuesday
+中|星期二
+英|tee
+英|e.
+英|Wednesday
+中|星期三
+英|double you
+英|Thursday
+中|星期四
+英|aitch
+英|are
+英|Friday
+中|星期五
+英|eff
+英|eye
+英|Saturday
+中|星期六
+中|我們先用英文，把整個故事聽一次。看著圖，猜猜看他們在說什麼。
+英|It's sunny. Let's go to the zoo.
+英|Good idea!
+英|Is it Sunday today?
+英|No, it isn't.
+英|What day is today?
+英|It's Monday. It's a holiday.
+英|The zoo is closed today.
+英|Where can we go?
+英|Let's go to the park.
+英|It's raining.
+英|Oh, no! What can we do?
+英|Let's go home.
+英|I like this game!
+英|We can have a good time, rain or shine.
+英|It's a fun day!
+中|故事聽完了。接下來，老師一句一句說明意思。
+中|意思是：天氣晴朗。我們去動物園吧。
+英|It's sunny.
+中|是「天氣晴朗」。
+英|Let's go to the zoo.
+中|是「我們去動物園吧」。
+中|意思是：好主意！
+中|是「好主意！」
+中|意思是：今天是星期日嗎？
+中|是「今天是星期日嗎？」
+中|意思是：不，不是。
+中|是「不，不是」。
+英|isn't
+中|就是
+英|is not
+中|意思是：今天星期幾？
+中|是「今天星期幾？」
+中|意思是：今天星期一。今天是假日。
+英|It's Monday.
+中|是「今天星期一」。
+英|holiday
+中|是「假日」。
+中|意思是：動物園今天沒開。
+英|zoo
+中|是動物園，
+英|closed
+中|是「關門的」。
+中|意思是：我們可以去哪裡？
+中|是「我們可以去哪裡？」
+中|意思是：我們去公園吧。
+英|park
+中|是公園。
+中|是「我們去公園吧」。
+中|意思是：下雨了。
+中|是「正在下雨」。
+中|意思是：糟糕！我們能做什麼？
+英|Oh, no!
+中|是「糟糕！」。
+英|What can we do?
+中|是「我們能做什麼？」
+中|意思是：我們回家吧。
+中|是「我們回家吧」。
+中|意思是：我喜歡這個遊戲！
+英|game
+中|是遊戲。
+中|是「我喜歡這個遊戲！」
+中|意思是：不管下雨還是晴天，我們都可以玩得很開心。
+英|have a good time
+中|是「玩得很開心」。
+英|rain or shine
+中|是「不管下雨還是晴天」。
+中|意思是：真是有趣的一天！
+英|fun
+中|是「有趣的」。
+中|是「真是有趣的一天！」
+中|最後，我們把單字再唸一次。
+中|名師教室上完了，去闖關吧！

@@ -335,3 +335,78 @@
 中|不會念的英文？點一下單字，就會念給你聽。
 中|念太快？按「設定」，把說話速度調慢。
 中|聽不到聲音？請關掉靜音，再把音量調大一點。
+# 2026-12-12 新增：簡單單字、5 秒自動出答案、故事教室中英一起說
+中|看圖片，小寶寶。英文怎麼說？
+中|看圖片，星星。英文怎麼說？
+中|星星。
+中|天使
+中|就是天使。
+中|看圖片，天使。英文怎麼說？
+英|sheep
+中|綿羊
+中|就是綿羊。
+中|看圖片，綿羊。英文怎麼說？
+中|綿羊。
+中|看圖片，男孩。英文怎麼說？
+中|晚上
+中|就是晚上。
+中|看圖片，晚上。英文怎麼說？
+中|晚上。
+中|就是心。
+中|看圖片，心。英文怎麼說？
+英|gift
+中|禮物
+中|就是禮物。
+中|看圖片，禮物。英文怎麼說？
+中|禮物。
+中|這是小寶寶。聽一聽，英文怎麼拼？
+英|B
+英|Y
+中|這是星星。聽一聽，英文怎麼拼？
+英|S
+英|T
+英|R
+中|這是天使。聽一聽，英文怎麼拼？
+英|N
+英|G
+英|E
+英|L
+中|這是綿羊。聽一聽，英文怎麼拼？
+英|H
+英|P
+中|這是男孩。聽一聽，英文怎麼拼？
+英|O
+中|這是晚上。聽一聽，英文怎麼拼？
+英|I
+中|這是心。聽一聽，英文怎麼拼？
+中|這是禮物。聽一聽，英文怎麼拼？
+英|F
+英|He started out as a tiny blank.
+英|He started out as a tiny baby.
+中|意思是：他一開始只是個小小嬰兒。
+英|A special baby blank is coming.
+英|A special baby boy is coming.
+中|意思是：一個特別的小男嬰要來了。
+英|A bright blank was in the sky.
+英|A bright star was in the sky.
+中|意思是：天上有一顆亮亮的星星。
+英|An blank came to the shepherds.
+英|An angel came to the shepherds.
+中|意思是：天使來到牧羊人那裡。
+英|The shepherds were with their blank.
+英|The shepherds were with their sheep.
+中|意思是：牧羊人和他們的綿羊在一起。
+英|It was a dark blank.
+英|It was a dark night.
+中|意思是：那是一個黑黑的夜晚。
+英|Jesus is God's blank to us.
+英|Jesus is God's gift to us.
+中|意思是：耶穌是上帝給我們的禮物。
+英|He makes our blank happy.
+英|He makes our heart happy.
+中|意思是：他讓我們的心很快樂。
+中|時間到了，答案是第一個。
+中|時間到了，答案是第二個。
+中|時間到了，答案是第三個。
+中|時間到了，答案是第四個。
+中|英文故事唸完了！接下來，我們一頁一頁，先聽英文，再聽中文。
